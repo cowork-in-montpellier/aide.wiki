@@ -63,10 +63,10 @@ A ta grande tristesse, ton forfait est expiré, et tu n’as plus accès à l’
 
 Pour ceci, c’est très simple :  
 * connecte-toi sur le système de facturation du cowork
-* rentre tes accès
-accès perdus ? 
-crée-toi une facture correspondant au forfait choisi
-une fois la facture créée, notes ton numéro de facture et donne-le aux responsables Vouchers (indice: les bureaux fixes, aka la Salle Licorne)
+* rentre tes accès. 
+_accès perdus ? Viens nous demander !_  
+* crée-toi une facture correspondant au forfait choisi
+* une fois la facture créée, notes ton numéro de facture et donne-le aux responsables Vouchers (indice: les bureaux fixes, aka la Salle Licorne)
 en échange il te remettent le ou les vouchers correspondant à ton choix de forfait
-il ne te reste plus qu’à rentrer ton voucher sur la page de connection du coworking…
-….et c’est reparti ! Welcome back
+* il ne te reste plus qu’à rentrer ton voucher sur la page de connection du coworking...
+* et c’est reparti ! Welcome back
