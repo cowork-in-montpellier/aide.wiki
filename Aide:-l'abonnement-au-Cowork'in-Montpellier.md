@@ -3,11 +3,11 @@
 > C’est grâce à ce système que l’on gère les abonnements, la facturation...en bref, grâce à ce beau système que tu peux venir travailler sereinement dans cet espace. 
 
 ## 2 cas de figure:
-1. [[tu es nouveau dans le coin (salut !)|1]](#1)
+1. [tu es nouveau dans le coin (salut !)]((#tu-es-nouveau)
 2. tu dois faire un renouvellement
 
 
-Tu es nouveau
+[Tu es nouveau](#tu-es-nouveau)
 Là encore, deux cas de figure possibles:
 
 tu fais un passage éclair dans nos locaux, tu passais par là, tu as vu de la lumière, mais tu ne comptes rester que quelques heures, une journée max avant de reprendre ta route de travailleur nomade.
