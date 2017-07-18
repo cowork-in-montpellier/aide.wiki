@@ -4,10 +4,10 @@
 
 ## 2 cas de figure:
 1. [tu es nouveau dans le coin (salut !)](#nouveau)
-2. tu dois faire un renouvellement
+2. [tu dois faire un renouvellement](#renouvellement)
 
 
-<a name=nouveau > Tu es nouveau</a>
+### <a id=nouveau >Tu es nouveau</a>
 Là encore, deux cas de figure possibles:
 
 tu fais un passage éclair dans nos locaux, tu passais par là, tu as vu de la lumière, mais tu ne comptes rester que quelques heures, une journée max avant de reprendre ta route de travailleur nomade.
@@ -42,7 +42,7 @@ rdv sur la page d’accueil du coworking, rentre ton premier voucher…
 Journée d’essai gratuite: comment en bénéficier ?
 Après cette 
 
-<span id="1">2) Renouvellement de forfait</span>
+### <a id=renouvellement> Renouvellement de forfait </a>
 A ta grande tristesse, ton forfait est expiré, et tu n’as plus accès à l’internet mondial dans les locaux du cowork ! Il est temps de renouveller ton abonnement. Pour ceci, c’est très simple :
 connecte-toi sur le système de facturation du cowork
 rentre tes accès
