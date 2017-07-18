@@ -48,12 +48,12 @@ Info préambulaire importante: nous sommes adeptes de la flexibilité, des emplo
 - pas d’engagement sur nos forfaits. Tu viens à la journée ou au forfait mensuel, et tu peux changer de formule à chaque renouvellement.
 - viens tester une première journée: c'est gratuit ! Et surtout ensuite dis-nous si ça t'a plût ou pas, et pourquoi.
 
-**Et après la journée d'essai ?**
-Voici les étapes à suivre pour bien commencer ton itinéraire de coworkeur:
-* te faire créer un compte utilisateur sur notre système: pour ça, demande autour de toi !
-* pendant cette étape de création de compte, on va te demander de choisir le forfait choisit (forfait multi-journées, ou forfaits mensuels: voir le détail sur l’affichage au mur ou encore sur notre site): la team cowork va t’aider à créer ta première facture (youpi !)
-* une fois créé, on t’envoie par mail ta facture, ainsi que tes accès créés, et on te fournis tes premiers “vouchers”, c’est-à-dire ton ou tes coupons d’accès au réseau
-* rdv sur la page d’accueil du coworking, rentre ton premier voucher…
+**Et après la journée d'essai ?**  
+Voici les étapes à suivre pour bien commencer ton itinéraire de coworkeur :
+* Te faire **créer un compte utilisateur** sur notre système: pour ça, demande autour de toi !
+* Pendant cette étape de création de compte, on va te demander de **choisir le forfait** choisi (forfait multi-journées, ou forfaits mensuels: voir le détail sur l’affichage au mur ou encore sur notre site): la team cowork va t’aider à créer ta première facture (youpi !)
+* Une fois créé, on t’envoie par mail ta facture, ainsi que tes accès créés, et on te fournis tes premiers “vouchers”, c’est-à-dire ton-ou tes- coupons d’accès au réseau
+* Rdv sur la page d’accueil du coworking, **rentre ton premier voucher**…
 * ...Et c’est parti ! Bienvenue à toi. Et n’hésite pas à demander autour de toi en cas de galère, ou pour toute question relative à l’espace
 
 
@@ -61,11 +61,11 @@ Voici les étapes à suivre pour bien commencer ton itinéraire de coworkeur:
 A ta grande tristesse, ton forfait est expiré, et tu n’as plus accès à l’internet mondial dans les locaux du cowork ! Il est temps de renouveller ton abonnement. 
 
 Pour ceci, c’est très simple :  
-* connecte-toi sur le système de facturation du cowork
-* rentre tes accès. 
-_accès perdus ? Viens nous demander !_  
-* crée-toi une facture correspondant au forfait choisi
-* une fois la facture créée, notes ton numéro de facture et donne-le aux responsables Vouchers (indice: les bureaux fixes, aka la Salle Licorne)
+* Connecte-toi sur le système de facturation du cowork
+* Rentre tes accès.  
+_Accès perdus ? Viens nous demander !_  
+* Crée-toi une facture correspondant au forfait choisi
+* Une fois la facture créée, notes ton numéro de facture et donne-le aux responsables Vouchers (indice: les bureaux fixes, aka la Salle Licorne)
 en échange il te remettent le ou les vouchers correspondant à ton choix de forfait
-* il ne te reste plus qu’à rentrer ton voucher sur la page de connection du coworking...
-* et c’est reparti ! Welcome back
+* Il ne te reste plus qu’à rentrer ton voucher sur la page de connection du coworking...
+* ...Et c’est reparti ! Welcome back
