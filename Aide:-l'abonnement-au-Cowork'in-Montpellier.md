@@ -57,7 +57,7 @@ Voici les étapes à suivre pour bien commencer ton itinéraire de coworkeur :
 * ...Et c’est parti ! Bienvenue à toi. Et n’hésite pas à demander autour de toi en cas de galère, ou pour toute question relative à l’espace
 
 
-## <a id=renouvellement> Renouvellement de forfait </a>
+## <a id=renouvellement> 2. Renouvellement de forfait </a>
 A ta grande tristesse, ton forfait est expiré, et tu n’as plus accès à l’internet mondial dans les locaux du cowork ! Il est temps de renouveller ton abonnement. 
 
 Pour ceci, c’est très simple :  
