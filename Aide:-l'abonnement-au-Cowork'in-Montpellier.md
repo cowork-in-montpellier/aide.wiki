@@ -7,7 +7,7 @@
 2. tu dois faire un renouvellement
 
 
-<span id="1">Tu es nouveau</span>
+Tu es nouveau
 Là encore, deux cas de figure possibles:
 
 tu fais un passage éclair dans nos locaux, tu passais par là, tu as vu de la lumière, mais tu ne comptes rester que quelques heures, une journée max avant de reprendre ta route de travailleur nomade.
@@ -42,7 +42,7 @@ rdv sur la page d’accueil du coworking, rentre ton premier voucher…
 Journée d’essai gratuite: comment en bénéficier ?
 Après cette 
 
-2) Renouvellement de forfait
+<span id="1">2) Renouvellement de forfait</span>
 A ta grande tristesse, ton forfait est expiré, et tu n’as plus accès à l’internet mondial dans les locaux du cowork ! Il est temps de renouveller ton abonnement. Pour ceci, c’est très simple :
 connecte-toi sur le système de facturation du cowork
 rentre tes accès
@@ -52,5 +52,4 @@ une fois la facture créée, notes ton numéro de facture et donne-le aux respon
 en échange il te remettent le ou les vouchers correspondant à ton choix de forfait
 il ne te reste plus qu’à rentrer ton voucher sur la page de connection du coworking…
 ….et c’est reparti ! Welcome back
-
 
