@@ -46,17 +46,16 @@ _En cas de galère à l’une des étapes de ce processus, n’hésite pas: lèv
 
 Info préambulaire importante: nous sommes adeptes de la flexibilité, des emplois du temps tordus et variables, de l’imprévu, des changements d’avis et des départs en voyages impromptus. C’est pourquoi:
 - pas d’engagement sur nos forfaits. Tu viens à la journée ou au forfait mensuel, et tu peux changer de formule à chaque renouvellement.
-- viens une première journée: si ça te plaît et que tu transforme l’essai en abonnement, on te rembourse cette journée “test” sur le prix de l’abonnement choisi (voire paragraphe ci-dessous)
+- viens tester une première journée: c'est gratuit ! Et surtout ensuite dis-nous si ça t'a plût ou pas, et pourquoi.
 
+**Et après la journée d'essai ?**
 Voici les étapes à suivre pour bien commencer ton itinéraire de coworkeur:
-te faire créer un compte utilisateur sur notre système: pour ça, demande autour de toi ! 
-pendant cette étape de création de compte, on va te demander de choisir le forfait choisit (forfait multi-journées, ou forfaits mensuels: voir le détail sur l’affichage au mur ou encore sur notre site): la team cowork va t’aider à créer ta première facture (youpi !)
-une fois créé, on t’envoie par mail ta facture, ainsi que tes accès créés, et on te fournis tes premiers “vouchers”, c’est-à-dire ton ou tes coupons d’accès au réseau
-rdv sur la page d’accueil du coworking, rentre ton premier voucher…
-...Et c’est parti ! Bienvenue à toi. Et n’hésite pas à demander autour de toi en cas de galère, ou pour toute question relative à l’espace
+* te faire créer un compte utilisateur sur notre système: pour ça, demande autour de toi !
+* pendant cette étape de création de compte, on va te demander de choisir le forfait choisit (forfait multi-journées, ou forfaits mensuels: voir le détail sur l’affichage au mur ou encore sur notre site): la team cowork va t’aider à créer ta première facture (youpi !)
+* une fois créé, on t’envoie par mail ta facture, ainsi que tes accès créés, et on te fournis tes premiers “vouchers”, c’est-à-dire ton ou tes coupons d’accès au réseau
+* rdv sur la page d’accueil du coworking, rentre ton premier voucher…
+* ...Et c’est parti ! Bienvenue à toi. Et n’hésite pas à demander autour de toi en cas de galère, ou pour toute question relative à l’espace
 
-Journée d’essai gratuite: comment en bénéficier ?
-Après cette 
 
 ### <a id=renouvellement> Renouvellement de forfait </a>
 A ta grande tristesse, ton forfait est expiré, et tu n’as plus accès à l’internet mondial dans les locaux du cowork ! Il est temps de renouveller ton abonnement. 
