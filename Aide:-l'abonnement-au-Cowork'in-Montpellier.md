@@ -1,10 +1,10 @@
 # S’abonner au coworking : le système de "Vouchers" (codes d'accès)
 
-> C’est grâce à ce système que l’on gère les abonnements, la facturation...en bref, grâce à ce beau système que tu peux venir travailler sereinement dans cet espace. 
+> C’est grâce à ce système que l’on gère les abonnements, la facturation...En bref, grâce à ce beau système que tu peux venir travailler sereinement dans cet espace. 
 
 ## 2 cas de figure:
-1. [tu es nouveau dans le coin (salut !)](#nouveau)
-2. [tu dois faire un renouvellement](#renouvellement)
+1. [Tu es nouveau dans le coin (salut !)](#nouveau)
+2. [Tu dois faire un renouvellement](#renouvellement)
 
 
 ## <a id=nouveau >1. Tu es nouveau</a>
@@ -14,7 +14,7 @@ Là encore, deux cas de figure possibles:
 
 ou
 
-> Tu es nouveau, tu veux tester, ça à l’air chouette, tu envisages de rester un peu mais tu n’es pas encore sûr
+> Tu es nouveau, tu veux tester, ça à l’air chouette, tu envisages de rester un peu mais tu n’es pas encore sûr.
 
   
 
