@@ -7,7 +7,7 @@
 2. [tu dois faire un renouvellement](#renouvellement)
 
 
-### <a id=nouveau >Tu es nouveau</a>
+### <a id=nouveau >1. Tu es nouveau</a>
 Là encore, deux cas de figure possibles:
 
 > Tu fais un passage éclair dans nos locaux, tu passais par là, tu as vu de la lumière, mais tu ne comptes rester que quelques heures, une journée max avant de reprendre ta route de travailleur nomade.
@@ -17,20 +17,20 @@ ou
 > Tu es nouveau, tu veux tester, ça à l’air chouette, tu envisages de rester un peu mais tu n’es pas encore sûr
 
 Détaillons un peu:
-* a) Passage éclair: 
+*** Passage éclair: **
 Pour toi nous avons des “mini-forfaits” qui courent de quelques heures à une journée complète. Step by step:
-connecte toi au wifi (réseau et code affichés sur les murs des salles)
-ouvre ton navigateur, tu seras alors redirigé vers la page de connexion du cowork
+* connecte toi au wifi (réseau et code affichés sur les murs des salles)
+* ouvre ton navigateur, tu seras alors redirigé vers la page de connexion du cowork
 
 Attention, parfois il te faut faire une étape supplémentaire: notre url n’est pas reconnue comme possédant un certificat de sécurité valide. En fonction de ton navigateur, la version utlisée et la pression atmosphérique, tu devras probablement cliquer sur “paramètres avancés” (Chrome), “ajouter une exception”, ou encore “aller sur la page de connexion” (Firefox).
 ![](https://github.com/cowork-in-montpellier/aide/blob/master/chrome-securitee.jpg)
 
-Si rien ne se passe, tente de te connecter à n’importe quel site pour activer la redirection
+* Si rien ne se passe, tente de te connecter à n’importe quel site pour activer la redirection
 
-une fois sur la page, fais ton choix de forfait
+* Une fois sur la page, fais ton choix de forfait
 le paiement s’effectue en carte directement sur le site
-...Et c’est parti ! Bonne navigation
-En cas de galère à l’une des étapes de ce processus, n’hésite pas: lève la tête et crie à l’aide, un coworkeur t’aideras sans soucis
+* ...Et c’est parti ! Bonne navigation
+_En cas de galère à l’une des étapes de ce processus, n’hésite pas: lève la tête et crie à l’aide, un coworkeur t’aideras sans soucis !_
 
 b) Nouveau coworkeur:
 Info préambulaire importante: nous sommes adeptes de la flexibilité, des emplois du temps tordus et variables, de l’imprévu, des changements d’avis et des départs en voyages impromptus. C’est pourquoi:
