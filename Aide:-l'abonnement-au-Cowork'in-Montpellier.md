@@ -16,10 +16,12 @@ ou
 
 > Tu es nouveau, tu veux tester, ça à l’air chouette, tu envisages de rester un peu mais tu n’es pas encore sûr
 
+  
 
-Détaillons un peu:
+Détaillons un peu :  
 
-**Passage éclair:**
+
+**Passage éclair :**
 
 Pour toi nous avons des “mini-forfaits” qui courent de quelques heures à une journée complète. Step by step:
 * connecte toi au wifi (réseau et code affichés sur les murs des salles)
@@ -57,9 +59,11 @@ Journée d’essai gratuite: comment en bénéficier ?
 Après cette 
 
 ### <a id=renouvellement> Renouvellement de forfait </a>
-A ta grande tristesse, ton forfait est expiré, et tu n’as plus accès à l’internet mondial dans les locaux du cowork ! Il est temps de renouveller ton abonnement. Pour ceci, c’est très simple :
-connecte-toi sur le système de facturation du cowork
-rentre tes accès
+A ta grande tristesse, ton forfait est expiré, et tu n’as plus accès à l’internet mondial dans les locaux du cowork ! Il est temps de renouveller ton abonnement. 
+
+Pour ceci, c’est très simple :  
+* connecte-toi sur le système de facturation du cowork
+* rentre tes accès
 accès perdus ? 
 crée-toi une facture correspondant au forfait choisi
 une fois la facture créée, notes ton numéro de facture et donne-le aux responsables Vouchers (indice: les bureaux fixes, aka la Salle Licorne)
