@@ -1,4 +1,4 @@
-# S’abonner au coworking : le système de Vouchers
+# S’abonner au coworking : le système de "Vouchers" (codes d'accès)
 
 > C’est grâce à ce système que l’on gère les abonnements, la facturation...en bref, grâce à ce beau système que tu peux venir travailler sereinement dans cet espace. 
 
@@ -7,7 +7,7 @@
 2. [tu dois faire un renouvellement](#renouvellement)
 
 
-### <a id=nouveau >1. Tu es nouveau</a>
+## <a id=nouveau >1. Tu es nouveau</a>
 Là encore, deux cas de figure possibles:
 
 > Tu fais un passage éclair dans nos locaux, tu passais par là, tu as vu de la lumière, mais tu ne comptes rester que quelques heures, une journée max avant de reprendre ta route de travailleur nomade.
@@ -21,11 +21,11 @@ ou
 Détaillons un peu :  
 
 
-**Passage éclair :**
+### Passage éclair :
 
 Pour toi nous avons des “mini-forfaits” qui courent de quelques heures à une journée complète. Step by step:
-* connecte toi au wifi (réseau et code affichés sur les murs des salles)
-* ouvre ton navigateur, tu seras alors redirigé vers la page de connexion du cowork
+* Connecte toi au wifi (réseau et code affichés sur les murs des salles)
+* Ouvre ton navigateur, tu seras alors redirigé vers la page de connexion du cowork
 
 Attention, parfois il te faut faire une étape supplémentaire: notre url n’est pas reconnue comme possédant un certificat de sécurité valide. En fonction de ton navigateur, la version utlisée et la pression atmosphérique, tu devras probablement cliquer sur “paramètres avancés” (Chrome), “ajouter une exception”, ou encore “aller sur la page de connexion” (Firefox).
 
@@ -35,14 +35,14 @@ Attention, parfois il te faut faire une étape supplémentaire: notre url n’es
 
 * Une fois sur la page, fais ton choix de forfait
 le paiement s’effectue en carte directement sur le site
-* ...Et c’est parti ! Bonne navigation
+* ...Et c’est parti ! Bonne navigation.
 
 _En cas de galère à l’une des étapes de ce processus, n’hésite pas: lève la tête et crie à l’aide, un coworkeur t’aideras sans soucis !_
 
 
 
 
-**Nouveau coworkeur:**
+### Nouveau coworkeur:
 
 Info préambulaire importante: nous sommes adeptes de la flexibilité, des emplois du temps tordus et variables, de l’imprévu, des changements d’avis et des départs en voyages impromptus. C’est pourquoi:
 - pas d’engagement sur nos forfaits. Tu viens à la journée ou au forfait mensuel, et tu peux changer de formule à chaque renouvellement.
@@ -57,7 +57,7 @@ Voici les étapes à suivre pour bien commencer ton itinéraire de coworkeur :
 * ...Et c’est parti ! Bienvenue à toi. Et n’hésite pas à demander autour de toi en cas de galère, ou pour toute question relative à l’espace
 
 
-### <a id=renouvellement> Renouvellement de forfait </a>
+## <a id=renouvellement> Renouvellement de forfait </a>
 A ta grande tristesse, ton forfait est expiré, et tu n’as plus accès à l’internet mondial dans les locaux du cowork ! Il est temps de renouveller ton abonnement. 
 
 Pour ceci, c’est très simple :  
