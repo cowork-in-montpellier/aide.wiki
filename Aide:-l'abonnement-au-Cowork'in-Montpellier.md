@@ -10,17 +10,20 @@
 ### <a id=nouveau >Tu es nouveau</a>
 Là encore, deux cas de figure possibles:
 
-tu fais un passage éclair dans nos locaux, tu passais par là, tu as vu de la lumière, mais tu ne comptes rester que quelques heures, une journée max avant de reprendre ta route de travailleur nomade.
-tu es nouveau, tu veux tester, ça à l’air chouette, tu envisages de rester un peu mais tu n’es pas encore sûr
+> Tu fais un passage éclair dans nos locaux, tu passais par là, tu as vu de la lumière, mais tu ne comptes rester que quelques heures, une journée max avant de reprendre ta route de travailleur nomade.
+
+ou
+
+> Tu es nouveau, tu veux tester, ça à l’air chouette, tu envisages de rester un peu mais tu n’es pas encore sûr
 
 Détaillons un peu:
-a) Passage éclair: 
+* a) Passage éclair: 
 Pour toi nous avons des “mini-forfaits” qui courent de quelques heures à une journée complète. Step by step:
 connecte toi au wifi (réseau et code affichés sur les murs des salles)
 ouvre ton navigateur, tu seras alors redirigé vers la page de connexion du cowork
 
 Attention, parfois il te faut faire une étape supplémentaire: notre url n’est pas reconnue comme possédant un certificat de sécurité valide. En fonction de ton navigateur, la version utlisée et la pression atmosphérique, tu devras probablement cliquer sur “paramètres avancés” (Chrome), “ajouter une exception”, ou encore “aller sur la page de connexion” (Firefox).
-
+![](https://github.com/cowork-in-montpellier/aide/blob/master/chrome-securitee.jpg)
 
 Si rien ne se passe, tente de te connecter à n’importe quel site pour activer la redirection
 
