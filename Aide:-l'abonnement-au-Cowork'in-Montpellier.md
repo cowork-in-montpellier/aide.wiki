@@ -20,6 +20,8 @@ connecte toi au wifi (réseau et code affichés sur les murs des salles)
 ouvre ton navigateur, tu seras alors redirigé vers la page de connexion du cowork
 
 Attention, parfois il te faut faire une étape supplémentaire: notre url n’est pas reconnue comme possédant un certificat de sécurité valide. En fonction de ton navigateur, la version utlisée et la pression atmosphérique, tu devras probablement cliquer sur “paramètres avancés” (Chrome), “ajouter une exception”, ou encore “aller sur la page de connexion” (Firefox).
+
+
 Si rien ne se passe, tente de te connecter à n’importe quel site pour activer la redirection
 
 une fois sur la page, fais ton choix de forfait
