@@ -16,6 +16,7 @@ ou
 
 > Tu es nouveau, tu veux tester, ça à l’air chouette, tu envisages de rester un peu mais tu n’es pas encore sûr
 
+
 Détaillons un peu:
 
 **Passage éclair:**
@@ -35,6 +36,9 @@ le paiement s’effectue en carte directement sur le site
 * ...Et c’est parti ! Bonne navigation
 
 _En cas de galère à l’une des étapes de ce processus, n’hésite pas: lève la tête et crie à l’aide, un coworkeur t’aideras sans soucis !_
+
+
+
 
 **Nouveau coworkeur:**
 
