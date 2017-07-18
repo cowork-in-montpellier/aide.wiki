@@ -3,7 +3,7 @@
 > C’est grâce à ce système que l’on gère les abonnements, la facturation...en bref, grâce à ce beau système que tu peux venir travailler sereinement dans cet espace. 
 
 ## 2 cas de figure:
-1. [tu es nouveau dans le coin (salut !)](#1)
+1. [[tu es nouveau dans le coin (salut !)]](#1)
 2. tu dois faire un renouvellement
 
 
@@ -52,4 +52,3 @@ une fois la facture créée, notes ton numéro de facture et donne-le aux respon
 en échange il te remettent le ou les vouchers correspondant à ton choix de forfait
 il ne te reste plus qu’à rentrer ton voucher sur la page de connection du coworking…
 ….et c’est reparti ! Welcome back
-
