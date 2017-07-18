@@ -66,6 +66,6 @@ Pour ceci, c’est très simple :
 _Accès perdus ? Viens nous demander !_  
 * Crée-toi une facture correspondant au forfait choisi
 * Une fois la facture créée, notes ton numéro de facture et donne-le aux responsables Vouchers (indice: les bureaux fixes, aka la Salle Licorne)
-en échange il te remettent le ou les vouchers correspondant à ton choix de forfait
+en échange ils te remettent le ou les vouchers correspondant à ton choix de forfait
 * Il ne te reste plus qu’à rentrer ton voucher sur la page de connection du coworking...
 * ...Et c’est reparti ! Welcome back
