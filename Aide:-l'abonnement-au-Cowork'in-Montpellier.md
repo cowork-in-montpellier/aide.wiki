@@ -17,6 +17,7 @@
 Step by step:
 * Connecte toi au wifi (réseau et code affichés sur les murs des salles)
 * Ouvre ton navigateur, tu seras alors redirigé vers la page de connexion du cowork
+![](https://github.com/cowork-in-montpellier/aide/blob/master/Capture%20d’écran%202017-08-01%20à%2011.10.09.png)
 
 Attention, parfois il te faut faire une étape supplémentaire: notre url n’est pas reconnue comme possédant un certificat de sécurité valide. En fonction de ton navigateur, la version utlisée et la pression atmosphérique, tu devras probablement cliquer sur “paramètres avancés” (Chrome), “ajouter une exception”, ou encore “aller sur la page de connexion” (Firefox).
 
