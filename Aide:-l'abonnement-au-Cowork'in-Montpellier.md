@@ -8,22 +8,13 @@
 
 
 ## <a id=nouveau >1. Tu es nouveau</a>
-Là encore, deux cas de figure possibles:
 
-> Tu fais un passage éclair dans nos locaux, tu passais par là, tu as vu de la lumière, mais tu ne comptes rester que quelques heures, une journée max avant de reprendre ta route de travailleur nomade.
+Info préambulaire importante: nous sommes adeptes de la flexibilité, des emplois du temps tordus et variables, de l’imprévu, des changements d’avis et des départs en voyages impromptus. C’est pourquoi:
+- pas d’engagement sur nos forfaits. Tu viens à la journée ou au forfait mensuel, et tu peux changer de formule à chaque renouvellement.
+- viens tester une première journée: c'est gratuit ! Et surtout ensuite dis-nous si ça t'a plût ou pas, et pourquoi.
 
-ou
-
-> Tu es nouveau, tu veux tester, ça à l’air chouette, tu envisages de rester un peu mais tu n’es pas encore sûr.
-
-  
-
-Détaillons un peu :  
-
-
-### Passage éclair :
-
-Pour toi nous avons des “mini-forfaits” qui courent de quelques heures à une journée complète. Step by step:
+Concrètement: bienvenue à toi ! Passe la tête par la porte, demande autour de toi, et pour ta première journée, récupère un Voucher "journée d'essai" qui te permet de te loguer à ton arrivée. 
+Step by step:
 * Connecte toi au wifi (réseau et code affichés sur les murs des salles)
 * Ouvre ton navigateur, tu seras alors redirigé vers la page de connexion du cowork
 
@@ -33,6 +24,26 @@ Attention, parfois il te faut faire une étape supplémentaire: notre url n’es
 
 * Si rien ne se passe, tente de te connecter à n’importe quel site pour activer la redirection
 
+* Une fois sur la page, entre le code Voucher qu'on t'as remis dans la case "J'ai un bon"
+* Et c'est parti ! Bienvenue.
+
+_**Et après la journée d'essai ?**_
+
+Content de ton test ? Allez reste un peu...Deux cas de figure possibles:
+
+> Tu fais un passage éclair dans nos locaux: travailleur nomade, tu es de passage dans notre belle ville et cherche hébergement pour quelques jours, voire quelques heures, avant de reprendre ta route.
+
+ou
+
+> Tu cherches un lieu où travailler, de manière ponctuelle ou régulière, ça à l’air chouette ici, tu envisages de rester un peu
+  
+Détaillons un peu :  
+
+
+### Passage éclair :
+
+Pour toi nous avons des “mini-forfaits” qui courent de quelques heures à une journée complète. Step by step:
+* Comme pour la journée d'essai, vas sur la page de connexion du cowork
 * Une fois sur la page, fais ton choix de forfait
 le paiement s’effectue en carte directement sur le site
 * ...Et c’est parti ! Bonne navigation.
@@ -42,17 +53,12 @@ _En cas de galère à l’une des étapes de ce processus, n’hésite pas: lèv
 
 
 
-### Nouveau coworkeur:
-
-Info préambulaire importante: nous sommes adeptes de la flexibilité, des emplois du temps tordus et variables, de l’imprévu, des changements d’avis et des départs en voyages impromptus. C’est pourquoi:
-- pas d’engagement sur nos forfaits. Tu viens à la journée ou au forfait mensuel, et tu peux changer de formule à chaque renouvellement.
-- viens tester une première journée: c'est gratuit ! Et surtout ensuite dis-nous si ça t'a plût ou pas, et pourquoi.
-
-**Et après la journée d'essai ?**  
-Voici les étapes à suivre pour bien commencer ton itinéraire de coworkeur :
+### Nouveau coworker:
+ 
+Après ta journée d'essai, voici les étapes à suivre pour bien commencer ton itinéraire de coworker :
 * Te faire **créer un compte utilisateur** sur notre système: pour ça, demande autour de toi !
-* Pendant cette étape de création de compte, on va te demander de **choisir le forfait** choisi (forfait multi-journées, ou forfaits mensuels: voir le détail sur l’affichage au mur ou encore sur notre site): la team cowork va t’aider à créer ta première facture (youpi !)
-* Une fois créé, on t’envoie par mail ta facture, ainsi que tes accès créés, et on te fournis tes premiers “vouchers”, c’est-à-dire ton-ou tes- coupons d’accès au réseau
+* Pendant cette étape de création de compte, on va te demander de **choisir un forfait** (forfait multi-journées, ou forfaits mensuels: voir le détail sur l’affichage au mur ou encore sur notre site): la team cowork va t’aider à créer ta première facture (youpi !)
+* Une fois créé, on t’envoie par mail ta facture, ainsi que tes accès, et on te fournis tes premiers “vouchers”, c’est-à-dire ton-ou tes- coupons d’accès au réseau
 * Rdv sur la page d’accueil du coworking, **rentre ton premier voucher**…
 * ...Et c’est parti ! Bienvenue à toi. Et n’hésite pas à demander autour de toi en cas de galère, ou pour toute question relative à l’espace
 
