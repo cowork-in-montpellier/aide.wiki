@@ -13,7 +13,7 @@
 - pas d’engagement sur nos forfaits. Tu viens à la journée ou au forfait mensuel, et tu peux changer de formule à chaque renouvellement.
 - viens tester une première journée: c'est gratuit ! Et surtout ensuite dis-nous si ça t'a plût ou pas, et pourquoi.
 
-Concrètement: bienvenue à toi ! Passe la tête par la porte, demande autour de toi, et pour ta première journée, récupère un Voucher "journée d'essai" qui te permet de te loguer à ton arrivée. 
+**Pour ta première journée :** passe la tête par la porte, demande autour de toi, et récupère un Voucher "journée d'essai" qui te permet de te loguer à ton arrivée. 
 Step by step:
 * Connecte toi au wifi (réseau et code affichés sur les murs des salles)
 * Ouvre ton navigateur, tu seras alors redirigé vers la page de connexion du cowork
@@ -25,7 +25,7 @@ Attention, parfois il te faut faire une étape supplémentaire: notre url n’es
 * Si rien ne se passe, tente de te connecter à n’importe quel site pour activer la redirection
 
 * Une fois sur la page, entre le code Voucher qu'on t'as remis dans la case "J'ai un bon"
-* Et c'est parti ! Bienvenue.
+* Et c'est parti ! Bienvenue à toi !
 
 _**Et après la journée d'essai ?**_
 
