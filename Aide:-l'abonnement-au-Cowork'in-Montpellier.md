@@ -45,10 +45,10 @@ Détaillons un peu :
 Pour toi nous avons des “mini-forfaits” qui courent de quelques heures à une journée complète. Step by step:
 * Comme pour la journée d'essai, vas sur la page de connexion du cowork
 * Une fois sur la page, fais ton choix de forfait
-le paiement s’effectue en carte directement sur le site
+* Le paiement s’effectue en carte directement sur le site
 * ...Et c’est parti ! Bonne navigation.
 
-_En cas de galère à l’une des étapes de ce processus, n’hésite pas: lève la tête et crie à l’aide, un coworkeur t’aideras sans soucis !_
+_En cas de galère à l’une des étapes de ce processus, n’hésite pas: lève la tête et crie à l’aide, un coworker t’aideras sans soucis !_
 
 
 
