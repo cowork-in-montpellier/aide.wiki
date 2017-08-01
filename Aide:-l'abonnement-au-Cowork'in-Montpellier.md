@@ -9,7 +9,7 @@
 
 ## <a id=nouveau >1. Tu es nouveau</a>
 
-Info préambulaire importante: nous sommes adeptes de la flexibilité, des emplois du temps tordus et variables, de l’imprévu, des changements d’avis et des départs en voyages impromptus. C’est pourquoi:
+> Info préambulaire importante: nous sommes adeptes de la flexibilité, des emplois du temps tordus et variables, de l’imprévu, des changements d’avis et des départs en voyages impromptus. C’est pourquoi:
 - pas d’engagement sur nos forfaits. Tu viens à la journée ou au forfait mensuel, et tu peux changer de formule à chaque renouvellement.
 - viens tester une première journée: c'est gratuit ! Et surtout ensuite dis-nous si ça t'a plût ou pas, et pourquoi.
 
